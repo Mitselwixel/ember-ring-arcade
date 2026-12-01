@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Ring — Arcade</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #050814;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Segoe UI", system-ui, sans-serif;
+  }
+  #wrap { width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+  canvas {
+    display: block; width: 100%; height: 100%;
+    background: #050814; cursor: crosshair;
+    image-rendering: auto;
+  }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="960" height="540">
+      Your browser needs canvas support to play Ember Ring.
+    </canvas>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
